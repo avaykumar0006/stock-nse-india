@@ -15,7 +15,7 @@ export const swaggerDocOptions = {
             },
             "license": {
                 "name": "MIT",
-                "url": "https://github.com/hi-imcodeman/stock-nse-india/blob/master/LICENSE"
+                "url": "https://github.com/avaykumar0006/stock-nse-india/blob/master/LICENSE"
             }
         },
         "servers": [

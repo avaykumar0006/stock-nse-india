@@ -5,6 +5,6 @@ const {
 
 const pkg = require('../package.json')
 
-pkg.name = `@hi-imcodeman/${pkg.name}`
+pkg.name = `@avaykumar0006/${pkg.name}`
 
 fs.writeFileSync(join(__dirname, '../package.json'), JSON.stringify(pkg))

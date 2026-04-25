@@ -3,11 +3,11 @@
 
 # National Stock Exchange - India (Unofficial)
 
-![](https://github.com/hi-imcodeman/stock-nse-india/workflows/CI/badge.svg) ![npm](https://img.shields.io/npm/dt/stock-nse-india) ![NPM](https://img.shields.io/npm/l/stock-nse-india) ![GitHub Release Date - Published_At](https://img.shields.io/npm/v/stock-nse-india) ![GitHub top language](https://img.shields.io/github/languages/top/hi-imcodeman/stock-nse-india)
+![](https://github.com/avaykumar0006/stock-nse-india/workflows/CI/badge.svg) ![npm](https://img.shields.io/npm/dt/stock-nse-india) ![NPM](https://img.shields.io/npm/l/stock-nse-india) ![GitHub Release Date - Published_At](https://img.shields.io/npm/v/stock-nse-india) ![GitHub top language](https://img.shields.io/github/languages/top/avaykumar0006/stock-nse-india)
 
 A comprehensive package and API server for accessing equity/index details and historical data from the National Stock Exchange of India. This project provides both an NPM package for direct integration and a full-featured GraphQL/REST API server.
 
-**📚 [Documentation](https://hi-imcodeman.github.io/stock-nse-india)** | **🚀 [Examples](https://github.com/hi-imcodeman/stock-nse-india/tree/master/examples)**
+**📚 [Documentation](https://avaykumar0006.github.io/stock-nse-india)** | **🚀 [Examples](https://github.com/avaykumar0006/stock-nse-india/tree/master/examples)**
 
 ## ✨ Features
 
@@ -57,7 +57,7 @@ console.log(historicalData);
 
 ```bash
 # Clone and setup
-git clone https://github.com/hi-imcodeman/stock-nse-india.git
+git clone https://github.com/avaykumar0006/stock-nse-india.git
 cd stock-nse-india
 npm install
 
@@ -91,7 +91,7 @@ npm install -g stock-nse-india
 
 ### Server Setup
 ```bash
-git clone https://github.com/hi-imcodeman/stock-nse-india.git
+git clone https://github.com/avaykumar0006/stock-nse-india.git
 cd stock-nse-india
 npm install
 npm start
@@ -426,7 +426,7 @@ CORS_CREDENTIALS=true
 
 ```bash
 # Clone repository
-git clone https://github.com/hi-imcodeman/stock-nse-india.git
+git clone https://github.com/avaykumar0006/stock-nse-india.git
 cd stock-nse-india
 
 # Install dependencies
@@ -474,10 +474,10 @@ npm test -- utils.spec.ts
 
 ## 📚 Documentation
 
-- **📖 [API Reference](https://hi-imcodeman.github.io/stock-nse-india)** - Complete API documentation
-- **🔍 [Examples](https://github.com/hi-imcodeman/stock-nse-india/tree/master/examples)** - Code examples and use cases
-- **📋 [Interfaces](https://hi-imcodeman.github.io/stock-nse-india/interfaces/)** - TypeScript interface definitions
-- **🏗️ [Modules](https://hi-imcodeman.github.io/stock-nse-india/modules/)** - Module documentation
+- **📖 [API Reference](https://avaykumar0006.github.io/stock-nse-india)** - Complete API documentation
+- **🔍 [Examples](https://github.com/avaykumar0006/stock-nse-india/tree/master/examples)** - Code examples and use cases
+- **📋 [Interfaces](https://avaykumar0006.github.io/stock-nse-india/interfaces/)** - TypeScript interface definitions
+- **🏗️ [Modules](https://avaykumar0006.github.io/stock-nse-india/modules/)** - Module documentation
 
 ## 🤝 Contributing
 
@@ -498,16 +498,16 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👥 Contributors
 
-<a href="https://github.com/hi-imcodeman/stock-nse-india/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=hi-imcodeman/stock-nse-india" />
+<a href="https://github.com/avaykumar0006/stock-nse-india/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=avaykumar0006/stock-nse-india" />
 </a>
 
 ## 🔗 Links
 
-- **🌐 Website:** [https://hi-imcodeman.github.io/stock-nse-india](https://hi-imcodeman.github.io/stock-nse-india)
+- **🌐 Website:** [https://avaykumar0006.github.io/stock-nse-india](https://avaykumar0006.github.io/stock-nse-india)
 - **📦 NPM:** [https://www.npmjs.com/package/stock-nse-india](https://www.npmjs.com/package/stock-nse-india)
 - **🐳 Docker Hub:** [https://hub.docker.com/r/imcodeman/nseindia](https://hub.docker.com/r/imcodeman/nseindia)
-- **🐛 Issues:** [https://github.com/hi-imcodeman/stock-nse-india/issues](https://github.com/hi-imcodeman/stock-nse-india/issues)
+- **🐛 Issues:** [https://github.com/avaykumar0006/stock-nse-india/issues](https://github.com/avaykumar0006/stock-nse-india/issues)
 
 ---
 

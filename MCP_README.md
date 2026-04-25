@@ -509,4 +509,4 @@ MIT License - see LICENSE file for details
 
 ## Support
 
-For issues and questions, please visit the [GitHub repository](https://github.com/hi-imcodeman/stock-nse-india).
+For issues and questions, please visit the [GitHub repository](https://github.com/avaykumar0006/stock-nse-india).

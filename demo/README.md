@@ -382,11 +382,11 @@ After running the demos, you'll understand:
 ### Project Links
 - **Main README**: [../README.md](../README.md)
 - **MCP Server Docs**: [../MCP_README.md](../MCP_README.md)
-- **API Documentation**: https://hi-imcodeman.github.io/stock-nse-india
-- **GitHub**: https://github.com/hi-imcodeman/stock-nse-india
+- **API Documentation**: https://avaykumar0006.github.io/stock-nse-india
+- **GitHub**: https://github.com/avaykumar0006/stock-nse-india
 
 ### Support
-- **Issues**: https://github.com/hi-imcodeman/stock-nse-india/issues
+- **Issues**: https://github.com/avaykumar0006/stock-nse-india/issues
 - **Email**: asraf.cse@gmail.com
 
 ---
